@@ -1,0 +1,133 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+
+
+.main {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgb(228, 229, 242);
+    height: 50px;
+    color: #0e469f;
+    display: flex;
+    justify-content: center;
+    box-shadow: 10px 3px 20px rgb(201, 239, 232);
+}
+
+.main ul {
+    padding: 10px;
+    display: flex;
+    list-style: none;
+}
+
+.main li {
+    margin: 2px 30px 2px 30px;
+    padding: 5px;
+
+}
+
+.image {
+    width: 50px;
+    height: 50px;
+    margin-right: 100px;
+}
+
+.image img {
+    width: 50px;
+    height: 50px;
+}
+
+.car {
+    margin: 20px 2px 2px 20px;
+}
+
+#BG {
+    margin-top: 10px;
+    background-image: url(./image/Home.jfif);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.bg-y{
+    border: 1px solid red;
+    width: 800px;
+    text-align: center;
+    color: #0e469f;
+    font-size: 3em;
+    margin-left: 300px;
+    z-index: 1000px;
+}
+
+#main {
+    background-color: rgb(220, 216, 216);
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    margin: 15px;
+}
+
+.calid-1 {
+    color: rgb(21, 190, 154);
+    width: 200px;
+    height: 350px;
+    background-color: rgb(255, 255, 255);
+    margin: 10px;
+    display: inline-block;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.calid-1 img {
+    width: 200px;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.calid-1 h2 {
+    margin-top: 20px;
+    color: #0e469f;
+}
+
+.calid-1 button {
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(228, 229, 242);
+    color: #0e469f;
+    width: 150px;
+    height: 30px;
+    margin-top: 30px;
+}
+
+:hover.calid-1 button {
+    border-radius: 10px;
+    border: none;
+    color: rgb(228, 229, 242);
+    background-color: #0e469f;
+    border: 2px solid rgb(228, 229, 242);
+    width: 150px;
+    height: 30px;
+    margin-top: 30px;
+}
+
+.ftr{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.ftr-1{
+    height: 270px;
+    width: 250px;
+    margin-top: 15px;
+}
+
+.ftr-2 {
+    justify-content: space-around;
+    margin-top: 200px;
+    height: 50px;
+}
